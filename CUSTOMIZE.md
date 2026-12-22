@@ -23,22 +23,22 @@ For this dark palette, also change the avatar's `color: white;` to `color: #1014
 3. In `index.html`, replace the initials element with:
 
 ```html
-<img class="avatar" src="profile.jpg" alt="Portrait of Alex Morgan">
+<img class="avatar" src="profile.jpg" alt="Portrait of Fahad Almarri">
 ```
 
-Replace Alex Morgan with your name. The file name must match exactly, including capitalization.
+Replace Fahad Almarri with your name. The file name must match exactly, including capitalization.
 
 ## 3. Add or remove links
 
 Inside the existing list, duplicate one list item and edit its address and label:
 
 ```html
-<li><a href="https://example.com/">My portfolio <span>Selected work</span></a></li>
+<li><a href="https://fxalmarri.com/">My portfolio <span>Selected work</span></a></li>
 ```
 
-Use your real URL in place of the example address. Delete the entire list item to hide a link.
+Replace Fahad's example URL with your own. Delete the entire list item to hide a link.
 
-To add an email link, use `mailto:you@example.com` as its address. Only publish an email you are comfortable making public.
+To add an email link, use `mailto:almarrif3355@gmail.com` as its address. Replace Fahad's example email with your own. Only publish an email you are comfortable making public.
 
 ## 4. Add a project or a short introduction
 
@@ -47,7 +47,7 @@ Copy the existing About me section inside `main`, give the new heading a unique 
 ```html
 <section class="about" aria-labelledby="projects-title">
   <h2 id="projects-title">Projects</h2>
-  <p>My first website — built with HTML and CSS.</p>
+  <p>My personal website — fxalmarri.com.</p>
 </section>
 ```
 
@@ -71,4 +71,5 @@ Add this to the bottom of `style.css`. Visitors who prefer reduced motion will n
 - Never publish passwords, API keys, private documents or personal details you want to keep private.
 
 Learn more: [HTML](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content) and [CSS](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics).
+
 

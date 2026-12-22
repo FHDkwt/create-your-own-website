@@ -1,5 +1,7 @@
 # Create your own website
 
+[العربية — الدليل والقالب العربي](README.ar.md)
+
 Build your first personal website and put it online for free. You do not need a computer science background, a terminal, a paid domain, or a paid hosting plan.
 
 This project includes a clean, mobile-friendly personal profile with room for your name, bio, social links and optional projects. Everything uses plain HTML and CSS.
@@ -20,7 +22,7 @@ A repository is simply a folder of files on GitHub. A fork is your own copy of s
 
 Open `index.html` in **your copy**, then click the pencil icon to edit it.
 
-Find the example name **Alex Morgan** and replace it with your name. Change the browser title, initials, subtitle, bio and social links. The comments in the file explain where to edit. Remove any example links you do not want.
+Find the example name **Fahad Almarri** and replace it with your name. Change the browser title, initials, subtitle, bio and social links. The comments in the file explain where to edit. The sample links point to Fahad's public accounts; replace them with your own. Remove any example links you do not want.
 
 Click **Commit changes**, then confirm the commit. A commit saves a version of your changes.
 
@@ -36,9 +38,9 @@ In your own repository:
 4. Choose the **main** branch and **/ (root)** folder, then click **Save**.
 5. Wait for the deployment to finish. Return to **Settings → Pages** and open the published address shown there.
 
-Your free address will look like `https://yourusername.github.io/my-website/`. Replace the username and repository name with your own. Share the address shown in Pages.
+Your free address will look like `https://fhdkwt.github.io/my-website/`. These are Fahad's illustrative details; replace the username and repository name with your own. Share the address shown in Pages.
 
-Want a shorter address? If you do not already have a personal GitHub Pages site, name your repository exactly `yourusername.github.io` (using your actual GitHub username), and your address can be `https://yourusername.github.io/`.
+Want a shorter address? If you do not already have a personal GitHub Pages site, name your repository exactly `fhdkwt.github.io` (using your actual GitHub username, not Fahad's example), and your address can be `https://fhdkwt.github.io/`.
 
 GitHub Pages supports static public sites on GitHub Free. You do not need to purchase a domain. Hosting is subject to [GitHub Pages limits and terms](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits).
 
@@ -75,4 +77,5 @@ Anything in a public repository or published website can be seen by others. Do n
 Official documentation: [Create a GitHub Pages site](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site) · [Configure deployment](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
 
 Created by [Fahad Almarri](https://github.com/FHDkwt) for anyone building their first website.
+
 
