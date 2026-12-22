@@ -2,6 +2,10 @@
 
 [العربية — الدليل والقالب العربي](README.ar.md)
 
+## Don't worry, it's not that difficult.
+
+You don't have to know how to code to get started. Follow one step at a time, and you'll have a website you can call your own.
+
 Build your first personal website and put it online for free. You do not need a computer science background, a terminal, a paid domain, or a paid hosting plan.
 
 This project includes a clean, mobile-friendly personal profile with room for your name, bio, social links and optional projects. Everything uses plain HTML and CSS.
@@ -77,5 +81,6 @@ Anything in a public repository or published website can be seen by others. Do n
 Official documentation: [Create a GitHub Pages site](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site) · [Configure deployment](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
 
 Created by [Fahad Almarri](https://github.com/FHDkwt) for anyone building their first website.
+
 
 
