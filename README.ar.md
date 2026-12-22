@@ -106,6 +106,11 @@ https://fhdkwt.github.io/
 
 [وثائق GitHub Pages الرسمية](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site)
 
+## عندك سؤال؟
+
+إذا واجهتك مشكلة أو عندك أي سؤال، تواصل معي مباشرةً على ديسكورد: `f.almarri`. ويمكنك أيضًا طرح سؤالك في [قسم الأسئلة والمشكلات على GitHub](https://github.com/FHDkwt/create-your-own-website/issues) حتى يستفيد الجميع من الإجابة.
+
 إعداد [فهد المري](https://github.com/FHDkwt)، لكل من يرغب في إنشاء موقعه الأول.
+
 
 

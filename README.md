@@ -80,7 +80,12 @@ Anything in a public repository or published website can be seen by others. Do n
 
 Official documentation: [Create a GitHub Pages site](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site) · [Configure deployment](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
 
+## Have a question?
+
+If you get stuck or have any questions, feel free to contact me directly on Discord: `f.almarri`. You can also ask a question in [GitHub Issues](https://github.com/FHDkwt/create-your-own-website/issues) so others can benefit from the answer.
+
 Created by [Fahad Almarri](https://github.com/FHDkwt) for anyone building their first website.
+
 
 
 
