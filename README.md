@@ -4,17 +4,13 @@
 
 ## Don't worry, it's not that difficult.
 
-You don't have to know how to code to get started. Follow one step at a time, and you'll have a website you can call your own.
-
-Build your first personal website and put it online for free. You do not need a computer science background, a terminal, a paid domain, or a paid hosting plan.
-
-This project includes a clean, mobile-friendly personal profile with room for your name, bio, social links and optional projects. Everything uses plain HTML and CSS.
+I put this guide together for anyone who wants a personal website but doesn't know where to start. You don't need programming experience, a paid domain or hosting. We'll use GitHub and a couple of files you can edit in your browser.
 
 ## What you need
 
 - A free [GitHub account](https://github.com/signup).
 - A web browser. A laptop or desktop is easiest for editing.
-- A few minutes to follow the steps. GitHub Pages may take additional time to deploy.
+- A little time to edit your files and wait for GitHub to publish them.
 
 ## 1. Make your own copy
 
@@ -26,11 +22,11 @@ A repository is simply a folder of files on GitHub. A fork is your own copy of s
 
 Open `index.html` in **your copy**, then click the pencil icon to edit it.
 
-Find the example name **Fahad Almarri** and replace it with your name. Change the browser title, initials, subtitle, bio and social links. The comments in the file explain where to edit. The sample links point to Fahad's public accounts; replace them with your own. Remove any example links you do not want.
+I used my own name and accounts as examples. Replace **Fahad Almarri**, the initials, page title, bio, and links with your own details. Follow the comments in the file, and delete any links you don't need.
 
 Click **Commit changes**, then confirm the commit. A commit saves a version of your changes.
 
-You can leave the design as it is for now.
+Leave the design as it is for now. You can change it later.
 
 ## 3. Publish your website
 
@@ -42,9 +38,9 @@ In your own repository:
 4. Choose the **main** branch and **/ (root)** folder, then click **Save**.
 5. Wait for the deployment to finish. Return to **Settings → Pages** and open the published address shown there.
 
-Your free address will look like `https://fhdkwt.github.io/my-website/`. These are Fahad's illustrative details; replace the username and repository name with your own. Share the address shown in Pages.
+Your free address will look like `https://fhdkwt.github.io/my-website/`. That's an example using my GitHub username. Share the actual address shown in your Pages settings. Anyone can open it without a GitHub account.
 
-Want a shorter address? If you do not already have a personal GitHub Pages site, name your repository exactly `fhdkwt.github.io` (using your actual GitHub username, not Fahad's example), and your address can be `https://fhdkwt.github.io/`.
+Want a shorter address? If you do not already have a personal GitHub Pages site, name your repository exactly `fhdkwt.github.io` (replace `fhdkwt` with your username), and your address can be `https://fhdkwt.github.io/`.
 
 GitHub Pages supports static public sites on GitHub Free. You do not need to purchase a domain. Hosting is subject to [GitHub Pages limits and terms](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits).
 
@@ -82,10 +78,6 @@ Official documentation: [Create a GitHub Pages site](https://docs.github.com/en/
 
 ## Have a question?
 
-If you get stuck or have any questions, feel free to contact me directly on Discord: `f.almarri`. You can also ask a question in [GitHub Issues](https://github.com/FHDkwt/create-your-own-website/issues) so others can benefit from the answer.
+If you have a question or get stuck at any step, message me on Discord (`f.almarri`) or open an [issue on GitHub](https://github.com/FHDkwt/create-your-own-website/issues).
 
-Created by [Fahad Almarri](https://github.com/FHDkwt) for anyone building their first website.
-
-
-
-
+[Fahad Almarri](https://github.com/FHDkwt)

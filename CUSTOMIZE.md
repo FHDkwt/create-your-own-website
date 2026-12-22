@@ -1,6 +1,6 @@
-# Optional: make it yours
+# Customize your website (optional)
 
-Start with the [main guide](README.md). Make one change at a time, commit it, and refresh your website after GitHub Pages finishes deploying.
+If you've already published your website using the [main guide](README.md), try these edits. Save each change with **Commit changes** and wait for Pages to publish it before refreshing.
 
 ## 1. Change the colors
 
@@ -65,11 +65,9 @@ Add this to the bottom of `style.css`. Visitors who prefer reduced motion will n
 ## 6. Final check
 
 - Open the website on your phone and computer.
-- Click every link and check spelling and readable contrast.
+- Open every link, check your spelling, and make sure the text is readable.
 - Remove unused sections and default example content.
 - Keep photos small and avoid distracting animations.
 - Never publish passwords, API keys, private documents or personal details you want to keep private.
 
 Learn more: [HTML](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content) and [CSS](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics).
-
-
